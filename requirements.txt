@@ -1,0 +1,8 @@
+flask
+python-docx
+pypdf
+python-pptx
+faiss-cpu
+numpy
+requests
+python-dotenv
